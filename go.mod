@@ -5,7 +5,7 @@ go 1.25.8
 require (
 	github.com/agentspecx/agentspec v0.0.0-00010101000000-000000000000
 	github.com/spf13/cobra v1.10.2
-	github.com/tetratelabs/wazero v1.11.0
+	github.com/tetratelabs/wazero v1.12.0
 )
 
 require (
@@ -25,7 +25,7 @@ require (
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	golang.org/x/oauth2 v0.34.0 // indirect
 	golang.org/x/sync v0.19.0 // indirect
-	golang.org/x/sys v0.41.0 // indirect
+	golang.org/x/sys v0.44.0 // indirect
 )
 
 replace github.com/agentspecx/agentspec => /Users/szaher/go/src/github.com/szaher/designs/agentspec
